@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Junior Data Analyst",
+    "company": "Northgate Retail",
+    "location": "Manchester (Hybrid)",
+    "seniority": "Junior",
+    "description": "We're looking for a Junior Data Analyst to join our commercial team. You'll write SQL to pull data from our warehouse, build and maintain Power BI dashboards, and turn numbers into clear recommendations for non-technical stakeholders. Strong Excel skills and an eye for data quality are essential. Experience with Python (pandas) is a plus. Great first role for a recent graduate."
+  },
+  {
+    "id": 2,
+    "title": "Graduate Data Scientist",
+    "company": "Helix Analytics",
+    "location": "Remote (UK)",
+    "seniority": "Graduate",
+    "description": "Graduate Data Scientist role on our modelling team. You'll work in Python (pandas, scikit-learn), build predictive models (regression, classification), run statistical tests, and communicate findings. An MSc in a quantitative or data discipline is expected. You'll learn experiment design and how to ship models. SQL for data extraction needed."
+  },
+  {
+    "id": 3,
+    "title": "Data Analyst",
+    "company": "Civic Insight",
+    "location": "Birmingham (On-site)",
+    "seniority": "Mid",
+    "description": "Data Analyst for a public-sector consultancy. Core stack is SQL and Tableau; you'll own dashboards end to end and present insight to clients. Comfortable cleaning messy data and explaining trade-offs. Any statistics background (hypothesis testing, regression) is valued. Stakeholder communication is as important as the technical work."
+  },
+  {
+    "id": 4,
+    "title": "Junior Machine Learning Engineer",
+    "company": "Loop AI",
+    "location": "Remote (UK)",
+    "seniority": "Junior",
+    "description": "Join us as a Junior ML Engineer. You'll train models in Python with scikit-learn and PyTorch, evaluate them properly, and help deploy them as services (Streamlit, FastAPI, Docker). We value people who understand the difference between a notebook and production. Git and clean code expected. Cloud (AWS) exposure a bonus."
+  },
+  {
+    "id": 5,
+    "title": "Data Scientist",
+    "company": "Meridian Health",
+    "location": "London (Hybrid)",
+    "seniority": "Mid",
+    "description": "Data Scientist for a health-tech company. You'll design and analyse A/B tests, build models in Python, and work with large datasets in SQL. Strong applied statistics (causal inference, confidence intervals) required. 2-4 years experience preferred. You'll partner with product to drive decisions with evidence."
+  },
+  {
+    "id": 6,
+    "title": "Senior Data Scientist",
+    "company": "Quantum Labs",
+    "location": "London (Hybrid)",
+    "seniority": "Senior",
+    "description": "Senior Data Scientist with 5+ years building production ML. Deep learning expertise (TensorFlow or PyTorch), strong software engineering, and a track record leading projects and mentoring. You'll own the modelling roadmap and set technical direction. PhD or equivalent experience preferred."
+  },
+  {
+    "id": 7,
+    "title": "Data Engineer",
+    "company": "Streamline Data",
+    "location": "Remote (UK)",
+    "seniority": "Mid",
+    "description": "Data Engineer to build and maintain our data platform. Heavy on SQL, Python, and building ETL pipelines. Experience with Spark, Airflow, and a cloud warehouse (Snowflake or BigQuery) is essential. You'll model data, ensure reliability, and support analysts. This is a pipelines-and-infrastructure role, not an analysis role."
+  },
+  {
+    "id": 8,
+    "title": "Business Intelligence Analyst",
+    "company": "Brightway Group",
+    "location": "Leeds (Hybrid)",
+    "seniority": "Mid",
+    "description": "BI Analyst to own reporting across the business. Expert Power BI (including DAX) and strong SQL are must-haves. You'll design data models, build self-serve dashboards, and translate business questions into metrics. Excel power-user. Comfortable presenting to senior leadership."
+  },
+  {
+    "id": 9,
+    "title": "Machine Learning Engineer (MLOps)",
+    "company": "Vector Systems",
+    "location": "Remote (UK/EMEA)",
+    "seniority": "Mid",
+    "description": "ML Engineer focused on MLOps. You'll productionise models with Docker, Kubernetes, and CI/CD on AWS. Strong Python and software engineering required; experience with model monitoring, feature stores, and pipeline orchestration. Less modelling, more shipping and reliability."
+  },
+  {
+    "id": 10,
+    "title": "Quantitative Analyst",
+    "company": "Ashford Capital",
+    "location": "London (On-site)",
+    "seniority": "Mid",
+    "description": "Quant Analyst for a trading firm. Advanced mathematics, stochastic calculus, and C++ are essential. You'll build pricing models and low-latency analytics. A strong numerate PhD (maths, physics, engineering) is expected. This is a highly technical, finance-specific role."
+  },
+  {
+    "id": 11,
+    "title": "Marketing Data Analyst",
+    "company": "Pulse Media",
+    "location": "Remote (UK)",
+    "seniority": "Junior",
+    "description": "Marketing Data Analyst to measure campaign performance. You'll use SQL and Google Analytics, build dashboards (Looker Studio or Power BI), and report on conversion and ROI. Comfort with spreadsheets and A/B test readouts. A curious, commercial mindset matters more than years of experience."
+  },
+  {
+    "id": 12,
+    "title": "Research Scientist (NLP)",
+    "company": "DeepText",
+    "location": "Cambridge (Hybrid)",
+    "seniority": "Senior",
+    "description": "Research Scientist in NLP. You'll design novel deep-learning architectures, run large-scale experiments, and publish at top venues. PhD in ML/NLP and a strong publication record required. Expert PyTorch and transformers. This is a research role at the frontier, not an applied analytics role."
+  }
+]

@@ -1,0 +1,36 @@
+DATA ANALYST / DATA SCIENTIST (early career)
+
+PROFILE
+Data professional with an MSc in Data Science and hands-on project experience
+turning messy real-world data into decisions. Strong in Python and SQL,
+applied statistics, and communicating results to non-technical stakeholders.
+Comfortable owning a problem end to end: data, analysis, modelling, and a
+clear write-up for stakeholders.
+
+SKILLS
+- Languages: Python (pandas, NumPy, scikit-learn, statsmodels), SQL, some R
+- Analysis: regression, classification, hypothesis testing, A/B testing,
+  exploratory data analysis, data cleaning
+- Visualisation / BI: Power BI, Matplotlib, Plotly, dashboards
+- Data: PostgreSQL, SQLite, Parquet; building reproducible pipelines
+- Tools: Git, Jupyter, Streamlit
+- Cloud: basic AWS
+
+PROJECTS
+- Energy usage analysis: regression modelling of smart-meter readings from
+  12k households; identified tariff and insulation effects on consumption;
+  controlled for seasonality and flagged data leakage.
+- Loan default screener: trained and deployed a calibrated classifier as a
+  Streamlit web app with model explainability (SHAP).
+- Logistics dashboard: interactive Streamlit/Plotly dashboard over ~800k
+  delivery records with on-time KPIs and regional analysis.
+
+EXPERIENCE
+Operations Analyst — logistics company (current)
+- Use data to monitor performance and build reports for management.
+Data roles (earlier) — short placements applying SQL and Python to business data.
+
+EDUCATION
+MSc Data Science — University of Leeds
+
+NOTE: This sample CV is fictional, for demonstrating the matcher.
