@@ -17,8 +17,8 @@ embeddings can.** This project ranks jobs by embedding the CV and each job descr
 same vector space and comparing them — then proves the point by showing how a naive keyword
 (TF-IDF) baseline ranks the *same* jobs.
 
-Look at the chart: for the **Junior ML Engineer** role the semantic score is **0.57** but the
-keyword score is just **0.07** — a strong match a keyword filter would throw away. Across the board
+Look at the chart: for the **Junior ML Engineer** role the semantic score is **~0.56** but the
+keyword score is just **~0.08** — a strong match a keyword filter would throw away. Across the board
 the navy (semantic) bars dwarf the grey (keyword) ones. That gap is the whole point.
 
 ## What it does
