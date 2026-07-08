@@ -3,7 +3,6 @@
 An NLP app that ranks job descriptions against a CV by **semantic fit** — using
 transformer sentence-embeddings, not keyword overlap — and shows the skill gap for each role.
 
-> **Live demo:** _add your Streamlit Community Cloud / Hugging Face Spaces URL here after deploying_
 
 ![Semantic vs keyword similarity](figures/semantic_vs_keyword.png)
 
@@ -51,7 +50,7 @@ Or just score the sample CV from the command line: `python src/matcher.py`.
 ## Deploy it (free)
 
 Push to **Streamlit Community Cloud** or a Hugging Face **Streamlit Space**; the model downloads on
-first boot. Paste the URL into the "Live demo" line above.
+first boot.
 
 ## Repo layout
 
