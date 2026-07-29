@@ -1,4 +1,4 @@
-# 🎯 Resume ↔ job semantic matcher
+# Resume ↔ job semantic matcher
 
 An NLP app that ranks job descriptions against a CV by **semantic fit** — using
 transformer sentence-embeddings, not keyword overlap — and shows the skill gap for each role.
